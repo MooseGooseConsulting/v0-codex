@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "v0",
+  "version": "0.1.0",
+  "description": "Connect Codex to Vercel's v0 API through its OAuth-enabled MCP server.",
+  "author": {
+    "name": "MooseGooseConsulting"
+  },
+  "repository": "https://github.com/MooseGooseConsulting/v0-codex",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "v0 for Codex",
+        "shortDescription": "Use Vercel v0 from Codex",
+        "longDescription": "Use your v0 account or team to list chats, generate and edit apps, inspect source files, and retrieve previews from Codex.",
+        "developerName": "MooseGooseConsulting",
+        "category": "Developer Tools",
+        "capabilities": ["Interactive"],
+        "defaultPrompt": "Use v0 to list my five most recent chats."
+      }
+    }
+  }
+}

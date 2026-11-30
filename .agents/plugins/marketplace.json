@@ -1,0 +1,20 @@
+{
+  "name": "v0-codex",
+  "interface": {
+    "displayName": "v0 for Codex"
+  },
+  "plugins": [
+    {
+      "name": "v0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/v0"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
