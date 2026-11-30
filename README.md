@@ -15,7 +15,15 @@ In Codex desktop, the registered marketplace also appears in **Plugins** as **v0
 
 ## Connect and try it
 
-Open a new Codex chat with **v0 for Codex** enabled. When Codex asks you to connect, sign in to v0 in the browser, choose the v0 account or team you want to use, and approve access. The plugin uses OAuth with dynamic client registration, so you can connect without creating an API key.
+Start the connection with:
+
+```sh
+codex mcp login v0
+```
+
+Sign in to v0 in the browser, choose the account or team you want to use, and approve access. Codex discovers OAuth and dynamic client registration from Vercel's server. You can connect without creating an API key.
+
+Open a new Codex chat with **v0 for Codex** enabled. If a running desktop session still shows the server as disconnected, reopen Codex after signing in.
 
 Try a read-only request first:
 
